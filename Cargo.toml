@@ -15,7 +15,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["PMAT Course"]
 license = "MIT"
-repository = "https://github.com/paiml/deterministic-mcp-agents-course"
+repository = "https://github.com/paiml/deterministic-mcp-agents"
 
 [workspace.dependencies]
 tokio = { version = "1.40", features = ["full"] }
