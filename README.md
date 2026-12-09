@@ -41,8 +41,8 @@ A comprehensive course implementation for building production-ready MCP (Model C
 
 ```bash
 # Clone the repository
-git clone https://github.com/paiml/deterministic-mcp-agents-course
-cd deterministic-mcp-agents-course
+git clone https://github.com/paiml/deterministic-mcp-agents
+cd deterministic-mcp-agents
 
 # Install development dependencies
 make install-dev
@@ -402,7 +402,7 @@ MIT License - See LICENSE file for details
 ## Support
 
 For issues and questions:
-- GitHub Issues: [github.com/paiml/deterministic-mcp-agents-course/issues](https://github.com/paiml/deterministic-mcp-agents-course/issues)
+- GitHub Issues: [github.com/paiml/deterministic-mcp-agents/issues](https://github.com/paiml/deterministic-mcp-agents/issues)
 - Documentation: [docs/](docs/)
 
 ## Acknowledgments

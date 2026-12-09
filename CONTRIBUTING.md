@@ -358,8 +358,7 @@ make run-all
 
 ## Getting Help
 
-- **Issues**: [GitHub Issues](https://github.com/paiml/deterministic-mcp-agents-course/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/paiml/deterministic-mcp-agents-course/discussions)
+- **Issues**: [GitHub Issues](https://github.com/paiml/deterministic-mcp-agents/issues)
 - **Documentation**: [Course Docs](./docs/)
 
 ## Release Process
