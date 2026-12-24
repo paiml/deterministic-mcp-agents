@@ -175,3 +175,33 @@ jobs:
           fi
           
           echo "✅ All required checks passed!"
+
+  # The required status check on main. Its id is the check name, so it has no name.
+  # Left out of needs: quality only echoes fixed text, coverage is
+  # continue-on-error, summary only restates the result of ci.
+  gate:
+    needs: [ci, examples]
+    if: always()
+    permissions: {}
+    timeout-minutes: 5
+    runs-on: [self-hosted, clean-room, tier2, X64]
+
+    steps:
+      - name: Refuse a pull request from a fork
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          BASE_REPO: ${{ github.repository }}
+        run: |
+          if [ "$EVENT_NAME" = pull_request ] && [ "$HEAD_REPO" != "$BASE_REPO" ]; then
+            echo "::error::pull requests from forks are not accepted"
+            exit 1
+          fi
+
+      - name: Check the needed results
+        env:
+          CI_RESULT: ${{ needs.ci.result }}
+          EXAMPLES_RESULT: ${{ needs.examples.result }}
+        run: |
+          echo "ci=$CI_RESULT examples=$EXAMPLES_RESULT"
+          [ "$CI_RESULT" = success ] && [ "$EXAMPLES_RESULT" = success ]
