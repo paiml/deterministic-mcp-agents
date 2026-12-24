@@ -7,7 +7,7 @@
 [![Coverage](https://img.shields.io/badge/coverage-80%25+-brightgreen.svg)](https://github.com/paiml/deterministic-mcp-agents/actions)
 [![Rust](https://img.shields.io/badge/rust-1.75%2B-orange.svg)](https://www.rust-lang.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PMAT](https://img.shields.io/badge/PMAT-ready-blue.svg)](https://github.com/paiml/pmat)
+[![PMAT](https://img.shields.io/badge/PMAT-ready-blue.svg)](https://github.com/paiml/paiml-mcp-agent-toolkit)
 [![Examples](https://img.shields.io/badge/examples-19-green.svg)](./modules)
 [![Modules](https://img.shields.io/badge/modules-5-blue.svg)](./modules)
 
