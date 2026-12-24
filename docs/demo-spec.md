@@ -1,6 +1,6 @@
 # Deterministic MCP Agents Demo Projects Specification
 
-## Repository: `github.com/paiml/deterministic-mcp-agents-course`
+## Repository: `github.com/paiml/deterministic-mcp-agents`
 
 ### Quality Enforcement Configuration
 
